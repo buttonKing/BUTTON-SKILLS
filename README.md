@@ -1,6 +1,6 @@
 # MyAiSKILLS
 
-我的 Claude Code 自定义 Skill 集合。
+Claude Code Skill 集合。
 
 ## Skills
 
